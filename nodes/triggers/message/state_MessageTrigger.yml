@@ -2,9 +2,9 @@
 id: state_MessageTrigger
 name: Сообщение
 position:
-  x: -83
-  y: 370
-next-step: state_condition
+  x: 0
+  y: 0
+next-step: state_loadOrder
 next-error-step: null
 parameters:
   placeholder: null

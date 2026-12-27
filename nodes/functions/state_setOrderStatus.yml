@@ -1,0 +1,34 @@
+---
+id: state_setOrderStatus
+name: Результат звонка
+position:
+  x: 650
+  y: 250
+next-step: null
+next-error-step: null
+parameters:
+  type: USER
+  collection: orderCall
+  function: setOrderStatus
+  is-tool: true
+  parameters:
+    orderId:
+      type: STRING
+      value: null
+      filled-ai: true
+    status:
+      type: STRING
+      value: null
+      filled-ai: true
+    changes:
+      type: STRING
+      value: null
+      filled-ai: true
+    comment:
+      type: STRING
+      value: null
+      filled-ai: true
+  context-config: null
+  hitl-tool-config: null
+  resilience-config: null
+  custom-headers: null

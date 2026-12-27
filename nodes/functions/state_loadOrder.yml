@@ -1,0 +1,18 @@
+---
+id: state_loadOrder
+name: Загрузка заказа
+position:
+  x: 400
+  y: 0
+next-step: state_OrderConfirmAgent
+next-error-step: null
+parameters:
+  type: USER
+  collection: orderCall
+  function: loadOrder
+  is-tool: false
+  parameters: {}
+  context-config: null
+  hitl-tool-config: null
+  resilience-config: null
+  custom-headers: null

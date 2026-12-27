@@ -1,0 +1,22 @@
+---
+id: state_hangUp
+name: Dialer.hangUp
+position:
+  x: 950
+  y: 250
+next-step: null
+next-error-step: null
+parameters:
+  type: SYSTEM
+  collection: Dialer
+  function: hangUp
+  is-tool: true
+  parameters:
+    text:
+      type: STRING
+      value: (звонок завершён)
+      filled-ai: false
+  context-config: null
+  hitl-tool-config: null
+  resilience-config: null
+  custom-headers: null
