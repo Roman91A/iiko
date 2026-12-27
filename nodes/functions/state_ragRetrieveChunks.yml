@@ -1,0 +1,30 @@
+---
+id: state_ragRetrieveChunks
+name: Rag.retrieveChunks
+position:
+  x: 667
+  y: 911
+next-step: null
+next-error-step: null
+parameters:
+  type: SYSTEM
+  collection: Rag
+  function: retrieveChunks
+  is-tool: true
+  parameters:
+    ragIntegration:
+      type: STRING
+      value: null
+      filled-ai: false
+    query:
+      type: STRING
+      value: "null"
+      filled-ai: true
+    historyMessageLimit:
+      type: INTEGER
+      value: "null"
+      filled-ai: true
+  context-config: null
+  hitl-tool-config: null
+  resilience-config: null
+  custom-headers: null
