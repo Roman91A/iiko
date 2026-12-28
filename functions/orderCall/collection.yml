@@ -1,4 +1,4 @@
 ---
 description: Загрузка заказа и фиксация результата звонка-подтверждения
-language: JAVASCRIPT
 dependencies: null
+language: JAVASCRIPT

@@ -1,30 +1,40 @@
 ---
 id: setOrderStatus
 name: setOrderStatus
-language: JAVASCRIPT
-description: >-
-  Фиксирует результат звонка-подтверждения заказа. Вызывай, когда исход разговора ясен,
-  до прощания и завершения звонка. Если клиент потом передумал — вызови повторно с новым статусом.
-response-description: Объект с полями ok, orderId, status, changes, comment, phone, updatedAt или ok=false и error.
+description: "Фиксирует результат звонка-подтверждения заказа. Вызывай, когда исхо\
+  д разговора ясен, до прощания и завершения звонка. Если клиент потом передумал —\
+  \ вызови повторно с новым статусом."
+response-description: "Объект с полями ok, orderId, status, changes, comment, phone,\
+  \ updatedAt или ok=false и error."
 parameters:
 - name: orderId
   type: STRING
   required: true
-  description: Номер заказа из контекста order_to_confirm, например PV-10482.
+  description: "Номер заказа из контекста order_to_confirm, например PV-10482."
+  properties: null
+  items: null
 - name: status
   type: STRING
   required: true
-  description: >-
-    Итог звонка, одно из значений: CONFIRMED — клиент подтвердил заказ без изменений;
-    CONFIRMED_WITH_CHANGES — подтвердил с изменениями; CANCELLED — отменил заказ;
-    CALLBACK_REQUESTED — просит перезвонить или соединить с менеджером;
-    WRONG_NUMBER — ошиблись номером или клиент не делал заказ;
-    NO_ANSWER — клиент молчит.
+  description: "Итог звонка, одно из значений: CONFIRMED — клиент подтвердил заказ\
+    \ без изменений; CONFIRMED_WITH_CHANGES — подтвердил с изменениями; CANCELLED\
+    \ — отменил заказ; CALLBACK_REQUESTED — просит перезвонить или соединить с мен\
+    еджером; WRONG_NUMBER — ошиблись номером или клиент не делал заказ; NO_ANSWER\
+    \ — клиент молчит."
+  properties: null
+  items: null
 - name: changes
   type: STRING
   required: false
-  description: Что именно клиент попросил изменить в заказе (состав, количество, модификаторы, адрес, время, оплата). Только для CONFIRMED_WITH_CHANGES.
+  description: "Что именно клиент попросил изменить в заказе (состав, количество,\
+    \ модификаторы, адрес, время, оплата). Только для CONFIRMED_WITH_CHANGES."
+  properties: null
+  items: null
 - name: comment
   type: STRING
   required: false
-  description: Причина отмены, удобное время перезвона, жалоба или вопрос клиента для менеджера.
+  description: "Причина отмены, удобное время перезвона, жалоба или вопрос клиента\
+    \ для менеджера."
+  properties: null
+  items: null
+language: JAVASCRIPT

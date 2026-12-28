@@ -1,0 +1,7 @@
+---
+key: 1000122054-plusofon_201-tyn
+name: Плюсофон 201
+host: 203106.voice.plusofon.ru
+port: 5060
+lines-available: 1
+accept-incoming: true

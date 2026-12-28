@@ -1,0 +1,9 @@
+---
+key: 1000122054-asr-jYt
+name: ASR по умолчанию
+provider-type: DYNAMIC
+access-type: INTERNAL
+settings:
+  type: DYNAMIC
+  providerKey: DEFAULT
+  settings: {}

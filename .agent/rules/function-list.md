@@ -188,3 +188,10 @@ For detailed info about parameters and response, read the corresponding file.
 - `Log.error` — Logs an error message
   Schema: .agent/system-functions/Log/error.json
 
+## User Functions
+
+- `orderCall.loadOrder` — Кладёт описание мок-заказа в общий контекст агента (ключ order_to_confirm). Данные заказа заданы внутри функции в объекте MOCK_ORDER.
+  Directory: functions/orderCall/loadOrder/
+- `orderCall.setOrderStatus` — Фиксирует результат звонка-подтверждения заказа. Вызывай, когда исход разговора ясен, до прощания и завершения звонка. Если клиент потом передумал — вызови повторно с новым статусом.
+  Directory: functions/orderCall/setOrderStatus/
+

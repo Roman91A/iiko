@@ -1,9 +1,9 @@
 ---
 id: loadOrder
 name: loadOrder
-language: JAVASCRIPT
-description: >-
-  Кладёт описание мок-заказа в общий контекст агента (ключ order_to_confirm).
+description: Кладёт описание мок-заказа в общий контекст агента (ключ order_to_confirm).
   Данные заказа заданы внутри функции в объекте MOCK_ORDER.
-response-description: Текстовое описание заказа, которое агент зачитывает клиенту.
+response-description: "Текстовое описание заказа, которое агент зачитывает клиенту\
+  ."
 parameters: []
+language: JAVASCRIPT

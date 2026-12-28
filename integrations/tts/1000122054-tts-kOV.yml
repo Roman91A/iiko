@@ -1,0 +1,10 @@
+---
+key: 1000122054-tts-kOV
+name: TTS Алёна
+provider-type: DYNAMIC
+access-type: INTERNAL
+settings:
+  type: DYNAMIC
+  providerKey: DEFAULT
+  settings:
+    voice: alena

@@ -1,0 +1,12 @@
+---
+key: 1000122054-iiko-1000122054-cFf-20953267664
+name: Телефония Плюсофон
+type: RESTERISK
+operator-channel-key: null
+settings:
+  sipTrunkKey: 1000122054-plusofon_201-tyn
+  ttsIntegrationKey: 1000122054-tts-kOV
+  asrIntegrationKey: 1000122054-asr-jYt
+  recordingEnabled: true
+  noiseEnabled: false
+  incomingCallsEnabled: true
