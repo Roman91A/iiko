@@ -3,9 +3,7 @@ id: loadOrder
 name: loadOrder
 language: JAVASCRIPT
 description: >-
-  Получает заказ для звонка-подтверждения и кладёт его описание в общий контекст агента
-  (ключ order_to_confirm). Источники по приоритету: customData после ProjectRouter.switchTo,
-  SIP-заголовки X-Order (JSON или URL-encoded JSON), X-Order-Id, X-Customer-Name,
-  payload дозвона (Dialer.getPayload). Если данных нет — демо-заказ.
+  Кладёт описание мок-заказа в общий контекст агента (ключ order_to_confirm).
+  Данные заказа заданы внутри функции в объекте MOCK_ORDER.
 response-description: Текстовое описание заказа, которое агент зачитывает клиенту.
 parameters: []

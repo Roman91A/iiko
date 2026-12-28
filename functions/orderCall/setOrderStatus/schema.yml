@@ -19,7 +19,7 @@ parameters:
     CONFIRMED_WITH_CHANGES — подтвердил с изменениями; CANCELLED — отменил заказ;
     CALLBACK_REQUESTED — просит перезвонить или соединить с менеджером;
     WRONG_NUMBER — ошиблись номером или клиент не делал заказ;
-    NO_ANSWER — автоответчик, голосовая почта или клиент молчит.
+    NO_ANSWER — клиент молчит.
 - name: changes
   type: STRING
   required: false
